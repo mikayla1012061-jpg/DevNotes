@@ -1,0 +1,1 @@
+A container to hold a [[value]] that can change.

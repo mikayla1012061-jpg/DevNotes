@@ -1,0 +1,1 @@
+Information held by a [[variable]] or [[constant]], etc.
